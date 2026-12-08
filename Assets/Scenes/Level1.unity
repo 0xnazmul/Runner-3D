@@ -9750,6 +9750,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7380151076124075975}
   - component: {fileID: 2701068993811936340}
+  - component: {fileID: 6871234567890123456}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -9757,6 +9758,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &6871234567890123456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5289743267706735579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19a8f3d9d3e4ed0aa647c2c876fb051, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_ActionsAsset: {fileID: -944628639613478452, guid: b98e6c6d81ad4f0090b6fabc037e1f19, type: 3}
 --- !u!4 &5326565201779201315
 Transform:
   m_ObjectHideFlags: 0

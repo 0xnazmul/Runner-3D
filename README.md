@@ -9,9 +9,9 @@ This project can be used as a **starter kit** for Android, iOS, or PC endless ru
 
 ## 🔥 Key Features
 
-- 🏃 **Smooth 3D runner mechanics** (swipe & keyboard supported)  
+- 🏃 **Player movement and jump controls** (WASD/arrows and mouse)
 - 🌍 **Endless terrain generation** with obstacles & tiles  
-- 📱 **Mobile-friendly controls** (swipe gestures for Android/iOS)  
+- ⌨️ **Keyboard and mouse input** powered by a project-owned Input System asset
 - 🎨 **Ready-to-use prefabs** for player, obstacles, UI, and ads  
 - 📊 **Score tracking system** with Game Over screen  
 - 💰 **AdsManager integration** for monetization (interstitial ads support)  
@@ -49,8 +49,10 @@ It’s designed for developers who want to **build hyper-casual games** quickly�
 ## ⚡ Quick Usage
 
 ### Player Controls
-- Swipe Left / Right on **mobile**  
-- Use **Arrow Keys** on **PC (Unity Editor)**  
+- Move with **WASD** or the **arrow keys** (camera-relative).
+- Jump with the **left mouse button**.
+- The project-owned Input Actions asset is `Assets/Input/RunnerPlayerActions.inputactions`.
+- In `Level1`, the active `Player` uses `PlayerInputHandler` and the Game Creator Character movement/jump systems. To use it on another Game Creator Character, add `PlayerInputHandler` and assign `RunnerPlayerActions` to its **Actions Asset** field.
 
 ### Score System
 - Distance traveled = higher score  
